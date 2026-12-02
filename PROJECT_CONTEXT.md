@@ -13,7 +13,7 @@
 5. **Orbit Assistant:** Client-side in-browser assistant (formerly "Guide" in code; UI displays **"Orbit"** with a text-only launcher) providing FAQ search, a `/patient`-only symptom precautions tool, and a rule-based emergency red-flag interceptor (`112` / `14416`).
 
 ## Routes
-- `/` — Landing page, architecture sandbox, comparison, guardrails, FAQ, and standalone Contact section (`#contact`)
+- `/` — Landing page, architecture sandbox, comparison, guardrails, FAQ, and combined About us & contact section (`#about`, `#contact`)
 - `/publisher` — Registry setup and clinician credential issuance/revocation
 - `/patient` — Encryption activation, file upload/encryption, integrity/tamper checks, time-bound sharing, and revocation
 - `/doctor` — Credential status, shared record decryption, and in-browser viewer
@@ -48,8 +48,6 @@
 - On-chain registration, grant/expire/revoke logic, and audit log decoding
 - Orbit search/symptom/red-flag logic and emergency hotline numbers
 
-## Recent Pivot Changes (`pivot/vvip-solo`)
-- **About Us Hidden:** Team grid on `/` is gated behind `const SHOW_ABOUT = false;` (code and `public/team/*` assets preserved for future restoration). "About" nav/footer links removed.
-- **Standalone Contact:** `#contact` section retained on `/` with email (`mailto:akshatupadhyay2501@gmail.com`) and LinkedIn (`https://www.linkedin.com/in/akshat-up`).
-- **Solo Positioning:** Removed academic/college references, enrollment numbers, and multi-author/team framing from user-facing UI, metadata, and docs.
-- **VVIP / Defence / Government Positioning:** Updated homepage, metadata, role pages, and Orbit greeting/FAQ to a discreet, need-to-know tone, added the "Built for" section, added a simulated emergency access demo control in the homepage sandbox, and reinforced Devnet prototype disclaimers.
+## Recent Pivot Changes (`pivot/vvip-solo` & About Restoration)
+- **About Us & Contact Restored:** Combined `#about` ("About us & contact") team grid and `#contact` ("Contact us") section on `/` are visible again with `const SHOW_ABOUT = true;` (toggleable back to `false`), along with `About` and `Contact` links in the desktop navbar, mobile menu, and footer.
+- **VVIP / Defence / Government Positioning:** Retained the updated homepage, metadata, role pages, and Orbit greeting/FAQ in a discreet, need-to-know tone, the "Built for" section, the simulated emergency access demo control in the homepage sandbox, and Devnet prototype disclaimers.

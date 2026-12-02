@@ -22,8 +22,8 @@ import {
   Cpu,
 } from "lucide-react";
 
-// Set to true to restore the About Us / Team grid section on the homepage.
-const SHOW_ABOUT = false;
+// Set to false to hide the About Us / Team grid section on the homepage.
+const SHOW_ABOUT = true;
 
 export default function HomePage() {
   const {
@@ -1191,31 +1191,35 @@ export default function HomePage() {
         </section>
 
         {/* ======================================================== */}
-        {/* E.10 ABOUT US (GATED BEHIND SHOW_ABOUT = false)          */}
+        {/* E.10 ABOUT US & CONTACT US (ONE COMBINED SECTION)        */}
         {/* ======================================================== */}
         {SHOW_ABOUT && (
           <section id="about" className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 scroll-mt-[104px]">
             <div className="rounded-2xl bg-[#F7FBFC] border border-[#DCEEF2] p-6 sm:p-12 space-y-12">
+
+              {/* Header */}
               <div className="text-center space-y-2 max-w-2xl mx-auto">
                 <div className="text-xs font-mono font-bold uppercase tracking-wider text-[#00B8D9]">
-                  Contributors
+                  The Team
                 </div>
                 <h2 className="font-headline text-3xl sm:text-4xl font-extrabold text-[#040B1A] tracking-tight">
-                  About
+                  About us &amp; contact
                 </h2>
                 <p className="text-sm text-[#64748B]">
-                  Patient-sovereign cryptographic infrastructure on Solana.
+                  Engineers building patient-sovereign cryptographic infrastructure on Solana.
                 </p>
               </div>
 
-              {/* Preserved team grid & public/team/* assets; toggle SHOW_ABOUT to true to restore */}
+              {/* PART 1: TEAM GRID */}
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                {/* Member 1: Akshat Upadhyay */}
                 <div className="p-6 rounded-2xl bg-white border border-[#DCEEF2] text-center space-y-4 hover:-translate-y-1.5 transition-transform duration-200 shadow-xs">
                   <div className="w-[128px] h-[128px] mx-auto rounded-full p-[2px] bg-[linear-gradient(135deg,#5EFCE8_0%,#2EE8C8_35%,#00C4E0_70%,#0084C2_100%)] shadow-md">
                     <div className="w-full h-full rounded-full overflow-hidden relative bg-[#040B1A]">
                       <Image
                         src="/team/akshat.webp"
-                        alt="Contributor 1"
+                        alt="Akshat Upadhyay"
                         fill
                         className="object-cover"
                         style={{ objectPosition: "50% 30%" }}
@@ -1227,15 +1231,19 @@ export default function HomePage() {
                     <h3 className="font-headline font-bold text-base text-[#040B1A]">
                       Akshat Upadhyay
                     </h3>
+                    <div className="font-mono text-xs font-semibold text-[#075985]">
+                      2300971640013
+                    </div>
                   </div>
                 </div>
 
+                {/* Member 2: Rushaan Khan */}
                 <div className="p-6 rounded-2xl bg-white border border-[#DCEEF2] text-center space-y-4 hover:-translate-y-1.5 transition-transform duration-200 shadow-xs">
                   <div className="w-[128px] h-[128px] mx-auto rounded-full p-[2px] bg-[linear-gradient(135deg,#5EFCE8_0%,#2EE8C8_35%,#00C4E0_70%,#0084C2_100%)] shadow-md">
                     <div className="w-full h-full rounded-full overflow-hidden relative bg-[#040B1A]">
                       <Image
                         src="/team/rushaan.webp"
-                        alt="Contributor 2"
+                        alt="Rushaan Khan"
                         fill
                         className="object-cover scale-[1.25]"
                         style={{ transformOrigin: "center center" }}
@@ -1245,17 +1253,21 @@ export default function HomePage() {
                   </div>
                   <div className="space-y-1">
                     <h3 className="font-headline font-bold text-base text-[#040B1A]">
-                      Contributor
+                      Rushaan Khan
                     </h3>
+                    <div className="font-mono text-xs font-semibold text-[#075985]">
+                      2300971640056
+                    </div>
                   </div>
                 </div>
 
+                {/* Member 3: Aviral Tiwari */}
                 <div className="p-6 rounded-2xl bg-white border border-[#DCEEF2] text-center space-y-4 hover:-translate-y-1.5 transition-transform duration-200 shadow-xs">
                   <div className="w-[128px] h-[128px] mx-auto rounded-full p-[2px] bg-[linear-gradient(135deg,#5EFCE8_0%,#2EE8C8_35%,#00C4E0_70%,#0084C2_100%)] shadow-md">
                     <div className="w-full h-full rounded-full overflow-hidden relative bg-[#040B1A]">
                       <Image
                         src="/team/aviral.webp"
-                        alt="Contributor 3"
+                        alt="Aviral Tiwari"
                         fill
                         className="object-cover"
                         style={{ objectPosition: "50% 28%" }}
@@ -1265,17 +1277,21 @@ export default function HomePage() {
                   </div>
                   <div className="space-y-1">
                     <h3 className="font-headline font-bold text-base text-[#040B1A]">
-                      Contributor
+                      Aviral Tiwari
                     </h3>
+                    <div className="font-mono text-xs font-semibold text-[#075985]">
+                      2300971640024
+                    </div>
                   </div>
                 </div>
 
+                {/* Member 4: Tushar Sharma */}
                 <div className="p-6 rounded-2xl bg-white border border-[#DCEEF2] text-center space-y-4 hover:-translate-y-1.5 transition-transform duration-200 shadow-xs">
                   <div className="w-[128px] h-[128px] mx-auto rounded-full p-[2px] bg-[linear-gradient(135deg,#5EFCE8_0%,#2EE8C8_35%,#00C4E0_70%,#0084C2_100%)] shadow-md">
                     <div className="w-full h-full rounded-full overflow-hidden relative bg-[#040B1A]">
                       <Image
                         src="/team/tushar.webp"
-                        alt="Contributor 4"
+                        alt="Tushar Sharma"
                         fill
                         className="object-cover scale-[2.3]"
                         style={{
@@ -1288,77 +1304,75 @@ export default function HomePage() {
                   </div>
                   <div className="space-y-1">
                     <h3 className="font-headline font-bold text-base text-[#040B1A]">
-                      Contributor
+                      Tushar Sharma
                     </h3>
+                    <div className="font-mono text-xs font-semibold text-[#075985]">
+                      2300971640066
+                    </div>
                   </div>
                 </div>
+
               </div>
+
+              {/* PART 2: CONTACT BLOCK (Inside the same container, separated by hairline divider) */}
+              <div id="contact" className="pt-10 border-t border-[#DCEEF2] space-y-6 scroll-mt-[104px]">
+                <div className="text-center space-y-1.5">
+                  <h3 className="font-headline text-2xl font-bold text-[#040B1A]">
+                    Contact us
+                  </h3>
+                  <p className="text-xs sm:text-sm text-[#64748B]">
+                    Have inquiries about SolHealth or medical protocol integration? Get in touch.
+                  </p>
+                </div>
+
+                <div className="flex flex-col sm:flex-row items-center justify-center gap-4 max-w-lg mx-auto">
+                  {/* Email Link */}
+                  <a
+                    href="mailto:akshatupadhyay2501@gmail.com"
+                    aria-label="Send email to Akshat Upadhyay"
+                    className="w-full sm:w-auto flex-1 flex items-center gap-3 p-3.5 rounded-xl bg-white border border-[#DCEEF2] hover:border-[#00B8D9] shadow-xs group transition-all"
+                  >
+                    <div className="w-10 h-10 rounded-full p-[2px] bg-[linear-gradient(135deg,#5EFCE8_0%,#2EE8C8_35%,#00C4E0_70%,#0084C2_100%)] shrink-0">
+                      <div className="w-full h-full rounded-full bg-white flex items-center justify-center text-[#065F6B]">
+                        <Mail className="w-4 h-4" />
+                      </div>
+                    </div>
+                    <div className="text-left overflow-hidden">
+                      <div className="text-[10px] font-mono uppercase text-[#64748B] font-bold">Email</div>
+                      <div className="text-xs font-headline font-bold text-[#040B1A] group-hover:text-[#00B8D9] truncate">
+                        akshatupadhyay2501@gmail.com
+                      </div>
+                    </div>
+                  </a>
+
+                  {/* LinkedIn Link */}
+                  <a
+                    href="https://www.linkedin.com/in/akshat-up"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Open Akshat Upadhyay's LinkedIn profile"
+                    className="w-full sm:w-auto flex-1 flex items-center gap-3 p-3.5 rounded-xl bg-white border border-[#DCEEF2] hover:border-[#00B8D9] shadow-xs group transition-all"
+                  >
+                    <div className="w-10 h-10 rounded-full p-[2px] bg-[linear-gradient(135deg,#5EFCE8_0%,#2EE8C8_35%,#00C4E0_70%,#0084C2_100%)] shrink-0">
+                      <div className="w-full h-full rounded-full bg-white flex items-center justify-center text-[#075985]">
+                        <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.64 1.64 0 1 0 0-3.28 1.64 1.64 0 0 0 0 3.28m1.4 9.74v-8.37H5.06v8.37h2.8z" />
+                        </svg>
+                      </div>
+                    </div>
+                    <div className="text-left overflow-hidden">
+                      <div className="text-[10px] font-mono uppercase text-[#64748B] font-bold">LinkedIn</div>
+                      <div className="text-xs font-headline font-bold text-[#040B1A] group-hover:text-[#00B8D9] truncate">
+                        linkedin.com/in/akshat-up
+                      </div>
+                    </div>
+                  </a>
+                </div>
+              </div>
+
             </div>
           </section>
         )}
-
-        {/* ======================================================== */}
-        {/* E.10B STANDALONE CONTACT SECTION                         */}
-        {/* ======================================================== */}
-        <section id="contact" className="max-w-[900px] mx-auto px-4 sm:px-6 lg:px-8 scroll-mt-[104px]">
-          <div className="rounded-2xl bg-[#F7FBFC] border border-[#DCEEF2] p-6 sm:p-10 space-y-6">
-            <div className="text-center space-y-1.5">
-              <div className="text-xs font-mono font-bold uppercase tracking-wider text-[#00B8D9]">
-                Direct Inquiries
-              </div>
-              <h2 className="font-headline text-2xl sm:text-3xl font-extrabold text-[#040B1A] tracking-tight">
-                Contact
-              </h2>
-              <p className="text-xs sm:text-sm text-[#64748B]">
-                Questions regarding SolHealth architecture or protocol integration.
-              </p>
-            </div>
-
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-4 max-w-lg mx-auto">
-              {/* Email Link */}
-              <a
-                href="mailto:akshatupadhyay2501@gmail.com"
-                aria-label="Send email to akshatupadhyay2501@gmail.com"
-                className="w-full sm:w-auto flex-1 flex items-center gap-3 p-3.5 rounded-xl bg-white border border-[#DCEEF2] hover:border-[#00B8D9] shadow-xs group transition-all"
-              >
-                <div className="w-10 h-10 rounded-full p-[2px] bg-[linear-gradient(135deg,#5EFCE8_0%,#2EE8C8_35%,#00C4E0_70%,#0084C2_100%)] shrink-0">
-                  <div className="w-full h-full rounded-full bg-white flex items-center justify-center text-[#065F6B]">
-                    <Mail className="w-4 h-4" />
-                  </div>
-                </div>
-                <div className="text-left overflow-hidden">
-                  <div className="text-[10px] font-mono uppercase text-[#64748B] font-bold">Email</div>
-                  <div className="text-xs font-headline font-bold text-[#040B1A] group-hover:text-[#00B8D9] truncate">
-                    akshatupadhyay2501@gmail.com
-                  </div>
-                </div>
-              </a>
-
-              {/* LinkedIn Link */}
-              <a
-                href="https://www.linkedin.com/in/akshat-up"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Open LinkedIn profile"
-                className="w-full sm:w-auto flex-1 flex items-center gap-3 p-3.5 rounded-xl bg-white border border-[#DCEEF2] hover:border-[#00B8D9] shadow-xs group transition-all"
-              >
-                <div className="w-10 h-10 rounded-full p-[2px] bg-[linear-gradient(135deg,#5EFCE8_0%,#2EE8C8_35%,#00C4E0_70%,#0084C2_100%)] shrink-0">
-                  <div className="w-full h-full rounded-full bg-white flex items-center justify-center text-[#075985]">
-                    <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.64 1.64 0 1 0 0-3.28 1.64 1.64 0 0 0 0 3.28m1.4 9.74v-8.37H5.06v8.37h2.8z" />
-                    </svg>
-                  </div>
-                </div>
-                <div className="text-left overflow-hidden">
-                  <div className="text-[10px] font-mono uppercase text-[#64748B] font-bold">LinkedIn</div>
-                  <div className="text-xs font-headline font-bold text-[#040B1A] group-hover:text-[#00B8D9] truncate">
-                    linkedin.com/in/akshat-up
-                  </div>
-                </div>
-              </a>
-            </div>
-          </div>
-        </section>
 
         {/* ======================================================== */}
         {/* E.11 CLOSING CTA BANNER                                   */}

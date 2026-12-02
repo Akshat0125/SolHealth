@@ -125,6 +125,7 @@ export default function RootLayout({
                 <Link href="/patient" className="hover:text-[#00B8D9] transition-colors">Patient</Link>
                 <Link href="/doctor" className="hover:text-[#00B8D9] transition-colors">Doctor</Link>
                 <Link href="/audit" className="hover:text-[#00B8D9] transition-colors">Audit</Link>
+                <Link href="/#about" className="hover:text-[#00B8D9] transition-colors">About</Link>
                 <Link href="/#contact" className="hover:text-[#00B8D9] transition-colors">Contact</Link>
               </div>
 
